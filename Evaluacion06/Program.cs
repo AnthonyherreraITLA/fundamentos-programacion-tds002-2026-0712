@@ -155,6 +155,7 @@ namespace Evaluacion06
         // =========================================================================
         // PARTE 4: ALBERT ADRIAN PEÑA PONCEANO (2026-0769)
         // Método con ciclo for y formato tabular para cuotas de préstamo
+        // Método de simulador de cuitas de prestamo bancario...
         // =========================================================================
         static void SimularCuotasPrestamo(double montoPrestamo, int meses)
         {
