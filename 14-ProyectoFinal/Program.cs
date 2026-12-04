@@ -306,6 +306,7 @@ static double CalcularTotalConItbis(double subtotal, double descuento)
 
 // ============================================================================
 // PARTE 4: REPORTE ESTADÍSTICO Y ALERTAS DE STOCK (Albert — 2026-0769)
+// Método de reporte estadístico y alerta  de stock...
 // ============================================================================
 
 static void MostrarReporteEstadistico(List<Producto> inventario)
